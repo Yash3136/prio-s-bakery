@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prio's Bakery</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Fresh cakes & bakery items — Order now!">
+  <style>
+   
+
+    /* ---------- Small helper comments ---------- */
+    /* REPLACE: logo.png -> তোমার লোগো ফাইল. নাম ঠিক রাখলে site’autoload করবে */
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brand">
+      <!-- REPLACE LOGO: রাখো "logo.png" নামে অথবা এখানে ট্রান্সফার করে নাম পরিবর্তন করো -->
+      <img src="imgs/logo.jpg" alt="Bakery Logo">
+      <div>
+        <h1>প্রিয়'স বেকারি</h1>
+        <div style="font-size:13px;color:#666">Fresh Cakes & Pastries • Savar,Dhamrai Dhaka</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#hero">Home</a>
+      <a href="#products">Menu</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="cta-btn" href="#contact">Order Now</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-left">
+      <h2>Freshly Baked Cakes — Order Online</h2>
+      <p>স্বাদে ভরপুর, তাজা এবং হাতে তৈরি কেক। বাছাই করো পছন্দের কেক, অর্ডার দাও, আমরা ডেলিভারি করে দেবো।</p>
+      <div class="hero-actions">
+        <a href="#pricing" class="btn-primary">Our Packages</a>
+        <a href="#products" class="btn-outline">See Menu</a>
+      </div>
+      <ul style="margin-top:18px;color:#555;list-style:disc;padding-left:18px">
+        <li>Custom design cakes</li>
+        <li>Birthday & Event cakes</li>
+        <li>Same-day pickup (depending on availability)</li>
+      </ul>
+    </div>
+
+    <div class="hero-right">
+      <!-- Product image placeholder. REPLACE with attractive cake photo -->
+      <img src="imgs/hero.jpg" alt="Featured Cake">
+      <div style="margin-top:12px;font-size:14px;color:#666">3 Tier Vanila Cake — Best Seller</div>
+    </div>
+  </section>
+
+  <!-- Product Gallery / Menu -->
+  <section class="gallery" id="products">
+    <h3 class="section-title">Popular Cakes </h3>
+    <div class="grid">
+      <!-- /* CHANGED: Updated cake images */ -->
+      <div class="product">
+        <img src="imgs/chocolate cake.jpg" alt="Chocolate Cake"> 
+        <h3>Chocolate Truffle</h3>
+        <div class="price">৳ 850</div>
+        <p style="font-size:13px;color:#666;margin-top:8px">Rich chocolate layers with cream and fresh berries.</p>
+      </div>
+
+      <div class="product">
+        <img src="imgs/rosh-malai.jpg" alt="rosh-malai">
+        <h3>Rosh-Malai Cake</h3>
+        <div class="price">৳ 750</div>
+        <p style="font-size:13px;color:#666;margin-top:8px">Classic black forest with cherry and whipped cream.</p>
+      </div>
+
+      <div class="product">
+        <img src="imgs/1000136262.jpg" alt="2 tier vanila cake"> 
+        <h3>2 tier Vanila cake</h3>
+        <div class="price">৳ 650</div>
+        <p style="font-size:13px;color:#666;margin-top:8px">Light vanilla sponge with creamy frosting.</p>
+      </div>
+
+      <div class="product">
+        <img src="imgs/butterscotch.jpg" alt="butterscotch"> <!-- /* CHANGED */ -->
+        <h3>Butter Scotch Cake</h3>
+        <div class="price">৳ 900</div>
+        <p style="font-size:13px;color:#666;margin-top:8px">Moist red velvet with cream cheese frosting.</p>
+      </div>
+
+      <div class="product">
+        <img src="imgs/theme.jpg" alt="theme cake"> <!-- /* CHANGED */ -->
+        <h3>Theme Cake</h3>
+        <div class="price">৳ 800</div>
+        <p style="font-size:13px;color:#666;margin-top:8px">Moist red velvet with cream cheese frosting.</p>
+      </div>
+
+      <!-- /* CHANGED: Facebook Page Link Button */ -->
+      <div style="grid-column:1/-1;text-align:center;margin-top:20px">
+        <a href="https://www.facebook.com/share/1C2VYNEhP4/" target="_blank" style="background:#1877f2;color:#fff;padding:12px 20px;border-radius:10px;font-weight:700;display:inline-block">Visit Our Facebook Page</a>
+        <!-- /* CHANGE HERE: Replace link with your real FB page */ -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing / Packages -->
+  <section class="pricing" id="pricing">
+    <h3 class="section-title">Packages</h3>
+    <div class="pricing-grid">
+      <div class="pkg">
+        <h4>Small (6 inch)</h4>
+        <div style="font-weight:800;font-size:20px;color:#b03a2e">৳ 450</div>
+        <p style="color:#666;margin-top:8px">2-4 persons — Ideal for small celebrations.</p>
+      </div>
+
+      <div class="pkg">
+        <h4>Medium (8 inch)</h4>
+        <div style="font-weight:800;font-size:20px;color:#b03a2e">৳ 850</div>
+        <p style="color:#666;margin-top:8px">4-8 persons — Most popular choice.</p>
+      </div>
+
+      <div class="pkg">
+        <h4>Large (10 inch)</h4>
+        <div style="font-weight:800;font-size:20px;color:#b03a2e">৳ 1400</div>
+        <p style="color:#666;margin-top:8px">10+ persons — For big events.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Owner -->
+  <section class="about">
+    <h3 class="section-title">About Our Bakery</h3>
+    <div class="about-inner">
+      <div>
+        <p>আমরা পেশাদার বেকারী — তাজা কেক, হ্যান্ডমেড পেস্ট্রি এবং পার্সোনালাইজ্ড অর্ডার করি। অর্ডার নিতে পারি ফোন/মেসেজ/ওয়েবসাইটের মাধ্যমে।</p>
+        <ul style="margin-top:12px;color:#555;list-style:disc;padding-left:18px">
+          <li>Fresh ingredients</li>
+          <li>Custom design</li>
+          <li>Fast service & friendly team</li>
+        </ul>
+      </div>
+      <div class="owner-photo">
+        <!-- REPLACE: owner.jpg দিয়ে নিজের ছবি রাখো -->
+        <img src="imgs/owner.jpg" alt="Owner Photo">
+        <div style="margin-top:8px;font-weight:700;color:#333">Owner: Nishat Tamanna Prionty</div>
+        <div style="color:#666;font-size:13px">Founder • Prio's Bakery </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Order Form -->
+  <section class="contact" id="contact">
+    <h3 class="section-title">Contact & Order</h3>
+    <p style="color:#555;margin-bottom:12px">ফরমটি পূরণ করো — আমরা ফোন/মেসেজ করব অথবা নিচের নম্বরে সরাসরি যোগাযোগ করো:</p>
+    <p style="font-weight:800;color:#b03a2e">Phone: +8801705779708 • Email: priosbakery@gmail.com</p>
+
+    <!-- NOTE: এই form শুধুমাত্র ফ্রন্টএন্ড। সার্ভার নেই। GitHub Pages এ পাঠাতে হলে Form обработка লাগবে (Netlify Form, Formspree ইত্যাদি) -->
+    <form>
+      <input type="text" placeholder="Full name" required>
+      <input type="tel" placeholder="Phone number" required>
+      <input type="text" placeholder="Product / Package (e.g. Medium 8 inch)" required>
+      <textarea rows="5" placeholder="Delivery date / Message"></textarea>
+      <button type="submit" class="submit">Send Order</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Prio's Bakery — All Rights Reserved
+  </footer>
+
+ 
+</body>
+</html>
